@@ -1,0 +1,28 @@
+{
+  "orders": [
+    {
+      "id": 1,
+      "customer": "Alice Nguyen",
+      "item": "Jollof Rice",
+      "quantity": 2,
+      "status": "delivered",
+      "date": "2026-05-01"
+    },
+    {
+      "id": 2,
+      "customer": "Brian Okafor",
+      "item": "Ndole",
+      "quantity": 1,
+      "status": "pending",
+      "date": "2026-05-03"
+    },
+    {
+      "id": 3,
+      "customer": "Carla Mendes",
+      "item": "Poulet DG",
+      "quantity": 3,
+      "status": "preparing",
+      "date": "2026-05-05"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+Analyse Critique
+
+1. Différence entre dependency et devDependency (Exemples du projet)
+- Dependency (Production) : Indispensable au fonctionnement de l'application en ligne. 
+  Exemple : "express", qui gère les requêtes et les routes HTTP du serveur.
+- DevDependency (Développement) : Outil utile uniquement pendant que l'on code. 
+  Exemple : "nodemon", qui redémarre automatiquement le serveur après une modification.
+
+2. Rôle de .env et .env.example
+- .env : Contient les vraies configurations et les données sensibles locales (ex: clés, ports). Il est secret et bloqué par .gitignore.
+- .env.example : Modèle public sans valeurs secrètes. Il sert de guide pour que les autres développeurs sachent quelles variables configurer.
+
+3. Pourquoi node_modules n'est jamais commité ?
+- Poids : Contient des milliers de fichiers lourds qui ralentiraient inutilement Git.
+- Compatibilité : Certains modules se compilent spécifiquement pour le système de l'utilisateur (Windows, Mac, Linux).
+- Automatisation : Le fichier package.json liste déjà tout. Un simple "npm install" suffit pour que npm retélécharge proprement les bons modules.
